@@ -5,7 +5,7 @@ import java.sql.DriverManager;
 import java.sql.SQLException;
 
 public class koneksiDB {
-    private static final String URL = "jdbc:mysql://localhost:3306/db_manajemen_mitra?useSSL=false&serverTimezone=Asia/Jakarta";
+    private static final String URL = "jdbc:mysql://localhost:3306/db_sinergi_kapital?useSSL=false&serverTimezone=Asia/Jakarta";
     private static final String USER = "root";
     private static final String PASSWORD = ""; // Sesuaikan jika MySQL kamu pakai password
 

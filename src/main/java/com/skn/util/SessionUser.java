@@ -1,0 +1,22 @@
+package com.skn.util;
+
+import com.skn.model.Pengguna;
+
+public class SessionUser {
+    private static Pengguna currentUser;
+
+    private SessionUser() {
+    }
+
+    public static void setCurrentUser(Pengguna user) {
+        currentUser = user;
+    }
+
+    public static Pengguna getCurrentUser() {
+        return currentUser;
+    }
+
+    public static void clear() {
+        currentUser = null;
+    }
+}
